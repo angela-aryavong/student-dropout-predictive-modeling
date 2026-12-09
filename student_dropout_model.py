@@ -18,8 +18,7 @@ from sklearn.metrics import (
 
 
 # Load the cleaned student dataset
-df = pd.read_excel("dataset_cleaned_students.xlsx")
-
+df = pd.read_csv("dataset_cleaned_students.csv")
 
 # Predictors used to predict student outcomes
 features = [
