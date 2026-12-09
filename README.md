@@ -34,9 +34,18 @@ My individual responsibilities focused on predictive modeling and final project 
 | Enrolled Recall | 24% |
 | Graduate Recall | 93% |
 
+
 The logistic regression model substantially outperformed the majority-class baseline. It performed particularly well when identifying students who dropped out.
 
 The primary limitation was the difficulty of  identifying students who remained enrolled, with recall of only 24%.
+
+### Accuracy vs. Baseline
+
+![Logistic Regression Accuracy vs. Majority-Class Baseline](accuracy_vs_baseline.png)
+
+### Confusion Matrix
+
+![Student Outcome Confusion Matrix](confusion_matrix.png)
 
 ## Business Insights
 
